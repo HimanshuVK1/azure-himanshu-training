@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: nginx-fleet-app
-  namespace: fleet-app-himanshuv
+  namespace: webapp-himanshuv
   labels:
     app: nginx-fleet
 spec:
